@@ -1,0 +1,10 @@
+{
+  "vape_puff": {
+    "sounds": [
+      {
+        "name": "charonmod:vape_puff",
+        "stream": false
+      }
+    ]
+  }
+}

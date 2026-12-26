@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "charonmod",
+	"version": "1.0.0",
+	"name": "Charon Baby Mod",
+	"description": "Adds the Charon Baby pod with vapor effects and sound.",
+	"authors": [
+		"Spice"
+	],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.spice.charonmod.CharonMod"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

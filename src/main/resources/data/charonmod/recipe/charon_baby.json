@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "MIC",
+    "CRC"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "M": "minecraft:magenta_dye",
+    "I": "minecraft:iron_ingot",
+    "C": "minecraft:cyan_dye",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "charonmod:charon_baby",
+    "count": 1
+  }
+}
